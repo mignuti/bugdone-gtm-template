@@ -40,7 +40,7 @@ the [data processing agreement](https://bugd.one/datenschutz/avv). Details:
 
 ## Support
 
-Questions and problems: [bugd.one](https://bugd.one) (use the report button on the site).
+Questions and problems: open an issue in this repository or use the report button on [bugd.one](https://bugd.one).
 
 ## License
 
