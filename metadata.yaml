@@ -1,5 +1,5 @@
 homepage: https://bugd.one
 documentation: https://bugd.one/docs#gtm
 versions:
-  - sha: TBD
-    changeNotes: Initial release.
+  - sha: 3703ca475f95abf70ef0fae33120a04f525ad308
+    changeNotes: Initial release – report button and JavaScript error tracking for bugd.one (project key, button style, position, distance from bottom/side, color, language, privacy policy URL, environment, release, host).
