@@ -1,0 +1,5 @@
+homepage: https://bugd.one
+documentation: https://bugd.one/docs#gtm
+versions:
+  - sha: TBD
+    changeNotes: Initial release.
